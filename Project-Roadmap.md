@@ -19,12 +19,14 @@ Glosseta is a continuously growing decentralized education platform aiming to br
 - Look to execute opportunities to expand the platform with regards to functionality in an effort grow site traffic and increase stickiness.  Some initial ideas involve adding a wikipedia style pages for more complex web3 topics like protocols, profile pages for DAOs, introducing an ENS lookup page and potentially a quiz page for web3 daily trivia (can look to incentive points/token system)
 - Look to source translators to begin to translate the existing terms for the original set of supported locales
 
-## Phase 2 (q4 2022 and beyond)
+## Phase 2 (q4 2022)
 
 - Start to investigate opportunities for turning Glosseta into a DAO and introducing a token.  Merging with a DAO is also an option
 - Investigate opportunities for introducing online web3 educational lessons/tutorials
 
+## Phase 3 and beyond
 
+TBD 😎 
 
 
 
