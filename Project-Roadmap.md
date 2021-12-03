@@ -15,6 +15,7 @@ Glosseta is a continuously growing decentralized education platform aiming to br
 
 - Continue to build the Glosseta community
 - Continue to grow social media following
+- Continue to build the knowledge base
 - Continue to look for and pursue open source funding opportunities to help ensure the growth of the platform
 - Look to execute opportunities to expand the platform with regards to functionality in an effort grow site traffic and increase stickiness.  Some initial ideas involve adding a wikipedia style pages for more complex web3 topics like protocols, profile pages for DAOs, introducing an ENS lookup page and potentially a quiz page for web3 daily trivia (can look to incentive points/token system)
 - Look to source translators to begin to translate the existing terms for the original set of supported locales
