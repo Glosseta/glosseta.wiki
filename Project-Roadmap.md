@@ -18,16 +18,17 @@ Glosseta is a continuously growing decentralized education platform aiming to br
 - Continue to build the knowledge base
 - Continue to look for and pursue open source funding opportunities to help ensure the growth of the platform
 - Look to execute opportunities to expand the platform with regards to functionality in an effort grow site traffic and increase stickiness.  Some initial ideas involve adding a wikipedia style pages for more complex web3 topics like protocols, profile pages for DAOs, introducing an ENS lookup page and potentially a quiz page for web3 daily trivia (can look to incentive points/token system)
-- Look to source translators to begin to translate the existing terms for the original set of supported locales
+- Begin work on Knowledge quests:  Knowledge quests are challenges that are to be held on a fixed time interval (TBD) and will provide users a quest like experience where they will set out to research and "make sense" of a given protocol/blockchain in small increments on a "map".  Quests will be made up of stages, with each stage focusing on researching/demystifying a key component of the subject at hand.  At the completion of the quest, the user will have accumulated enough knowledge to be able to make a succinct 2-3 sentence definition to be considered as the official definition to be added to the Glosseta knowledge base.  Users will earn some form of an on-chain reward (token, nft or poap) as proof that they have completed the quest and are experts of this protocol/blockchain.  This proof will then be shown on the users ENSpect profile building up to what will eventually be a on-chain "resume" in conjunction with future endeavours.   The hope is that these experts would then project to be candidates to be  "teaching assistants" when Glosseta looks to form a DAO.
 
 ## Phase 2 (q4 2022)
 
-- Start to investigate opportunities for turning Glosseta into a DAO and introducing a token.  Merging with a DAO is also an option
-- Investigate opportunities for introducing online web3 educational lessons/tutorials
+- Continue work on building knowledge quests
+- Look to opportunities to integrate with other on-chain data sources to increase ENSpect page profile
+- Start to investigate opportunities for turning Glosseta into a DAO Merging with a DAO is also an option
 
-## Phase 3 and beyond
+## Phase 4
 
-TBD 😎 
+- Look to officially introduce Glosseta DAO and governance token
 
 
 
