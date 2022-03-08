@@ -26,7 +26,7 @@ Glosseta is a continuously growing decentralized education platform aiming to br
 - Look to opportunities to integrate with other on-chain data sources to increase ENSpect page profile
 - Start to investigate opportunities for turning Glosseta into a DAO Merging with a DAO is also an option
 
-## Phase 4
+## Phase 4 (2023)
 
 - Look to officially introduce Glosseta DAO and governance token
 
