@@ -16,13 +16,14 @@ Glosseta is a continuously growing decentralized education platform aiming to br
 - Continue to build the Glosseta community
 - Continue to grow social media following
 - Continue to build the knowledge base
-- Continue to look for and pursue open source funding opportunities to help ensure the growth of the platform
-- Look to execute opportunities to expand the platform with regards to functionality in an effort grow site traffic and increase stickiness.  Some initial ideas involve adding a wikipedia style pages for more complex web3 topics like protocols, profile pages for DAOs, introducing an ENS lookup page and potentially a quiz page for web3 daily trivia (can look to incentive points/token system)
-- Begin work on Knowledge quests:  Knowledge quests are challenges that are to be held on a fixed time interval (TBD) and will provide users a quest like experience where they will set out to research and "make sense" of a given protocol/blockchain in small increments on a "map".  Quests will be made up of stages, with each stage focusing on researching/demystifying a key component of the subject at hand.  At the completion of the quest, the user will have accumulated enough knowledge to be able to make a succinct 2-3 sentence definition to be considered as the official definition to be added to the Glosseta knowledge base.  Users will earn some form of an on-chain reward (token, nft or poap) as proof that they have completed the quest and are experts of this protocol/blockchain.  This proof will then be shown on the users ENSpect profile building up to what will eventually be a on-chain "resume" in conjunction with future endeavours.   The hope is that these experts would then project to be candidates to be  "teaching assistants" when Glosseta looks to form a DAO.
+- Continue to look for and pursue funding opportunities to help ensure the growth of the platform
+- Begin work on Knowledge modules:  To take the Glosseta platform to the next level and provide the globe with the proper, factual representation web3 and it's ecosystem the Glosseta Foundation is seeking grants to help create decentralized knowledge modules whose content will be stored on the Arweave storage protocol.  The content will and must always be stored in a decentralized manner in order to prevent it from being censored by those looking to oppress, fool or deny the average person from factual web3 education.  To build these modules, we will need the help of the entire web3 community (and beyond) from developers, educators, protocols, decentralized applications, and the true pioneers of the space in order to be able to articulate the most accurate and digestible representation of the ecosystem.  To the point, partnerships and collaborations will be sought after.
+- Explore avenues to deploy Glosseta in a decentralized manner
 
 ## Phase 2 (q4 2022)
 
-- Continue work on building knowledge quests
+- Continue work on building knowledge modules and building partnerships for content
+- Explore opportunities to provide on-chain accreditation for knowledge module completion
 - Look to opportunities to integrate with other on-chain data sources to increase ENSpect page profile
 - Start to investigate opportunities for turning Glosseta into a DAO Merging with a DAO is also an option
 
